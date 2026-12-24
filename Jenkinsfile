@@ -41,13 +41,13 @@ pipeline {
                 sshagent(credentials: ['website-server-ssh']) {
 
                     sh """
-                        ssh ubuntu@10.0.18.177 \
+                        ssh ubuntu@10.0.18.186 \
                         'mkdir -p /var/www/html'
 
                         scp index.html style.css \
-                        ubuntu@10.0.18.177:/var/www/html/
+                        ubuntu@10.0.18.186:/var/www/html/
 
-                        ssh ubuntu@10.0.18.177 \
+                        ssh ubuntu@10.0.18.186 \
                         'chmod 644 /var/www/html/index.html /var/www/html/style.css'
                     """
                 }
