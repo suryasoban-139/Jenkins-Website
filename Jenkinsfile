@@ -41,7 +41,7 @@ pipeline {
                 sshagent(credentials: ['website-server-ssh']) {
 
                     sh """
-                        ssh ubuntu@${10.0.18.177} \
+                        ssh ubuntu@10.0.18.177 \
                         'mkdir -p /var/www/html'
 
                         scp index.html style.css \
